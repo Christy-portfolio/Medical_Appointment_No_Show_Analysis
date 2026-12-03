@@ -106,6 +106,12 @@ The monthly no-show rates showed relatively small variations.
 Note: The six categories used in this analysis were created by grouping neighbourhoods. They are not actual hospital
 departments. Findings from this analysis should therefore be interpreted cautiously.
 
+## Dashboard Development
+
+An interactive Excel dashboard was created to present the analysis visually. Slicers let users filter appointment records and explore no-show patterns by patient demographics, appointment day, department, SMS reminders, and other relevant factors.
+
+### Dashboard Preview
+
 ## Recommendations
 
 - Consider additional reminders and follow-up for appointments scheduled well in advance.
