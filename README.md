@@ -112,7 +112,7 @@ An interactive Excel dashboard was created to present the analysis visually. Sli
 
 ### Dashboard Preview
 
-https://github.com/Christy-portfolio/Medical_Appointment_No_Show_Analysis/blob/main/Dashboard_1.png
+![Medical Appointment No-Show Dashboard](Dashboard_1.png)
 
 ## Recommendations
 
