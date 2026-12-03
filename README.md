@@ -114,6 +114,8 @@ An interactive Excel dashboard was created to present the analysis visually. Sli
 
 ![Medical Appointment No-Show Dashboard](Dashboard_1.png)
 
+![Medical Appointment No-Show Dashboard](Dashboard_2.png)
+
 ## Recommendations
 
 - Consider additional reminders and follow-up for appointments scheduled well in advance.
